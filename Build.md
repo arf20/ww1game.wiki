@@ -13,3 +13,5 @@ mkdir build && cd build
 cmake ..
 make
 ```
+
+Optionally add `-DCMAKE_BUILD_TYPE=Debug` to build with Debug symbols for gdb
